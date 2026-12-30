@@ -14,7 +14,7 @@ const PLATFORM_DIR = path.join(DATA_DIR, 'platform');
 let ADMIN_TOKEN = process.env.ADMIN_TOKEN || '';
 const MAX_FILE = 20 * 1024 * 1024;
 const MAX_REQUEST = MAX_FILE + 1024 * 1024;
-const DOMAINS = new Set(['Construction', 'Agriculture', 'Electro-mechanical', 'Robotics', 'Information Technology', 'Renewable Energy', 'Defence', 'Rural Development', 'Space']);
+const DOMAINS = new Set(["Water Security, Drought Management & Climate Resilience", "Engineering & Technological Innovation", "Artificial Intelligence, Computing & Digital Technologies", "Smart Infrastructure & Urban Development", "Healthcare, Biomedical & Life Sciences", "Agriculture, Food & Rural Development", "Automation, Robotics & Intelligent Systems", "Transportation, Mobility & Automotive Technologies", "Social Innovation & Community Development"]);
 const MIME = new Map([
   ['.ppt', new Set(['application/vnd.ms-powerpoint', 'application/octet-stream'])],
   ['.pptx', new Set(['application/vnd.openxmlformats-officedocument.presentationml.presentation', 'application/zip', 'application/octet-stream'])],

@@ -2,7 +2,7 @@ import { randomUUID, timingSafeEqual } from 'node:crypto';
 import { getStore } from '@netlify/blobs';
 
 const MAX_FILE = 4 * 1024 * 1024;
-const DOMAINS = new Set(['Construction', 'Agriculture', 'Electro-mechanical', 'Robotics', 'Information Technology', 'Renewable Energy', 'Defence', 'Rural Development', 'Space']);
+const DOMAINS = new Set(["Water Security, Drought Management & Climate Resilience", "Engineering & Technological Innovation", "Artificial Intelligence, Computing & Digital Technologies", "Smart Infrastructure & Urban Development", "Healthcare, Biomedical & Life Sciences", "Agriculture, Food & Rural Development", "Automation, Robotics & Intelligent Systems", "Transportation, Mobility & Automotive Technologies", "Social Innovation & Community Development"]);
 const TYPES = new Map([
   ['.ppt', 'application/vnd.ms-powerpoint'],
   ['.pptx', 'application/vnd.openxmlformats-officedocument.presentationml.presentation'],
